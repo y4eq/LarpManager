@@ -25,11 +25,11 @@
 
 ---
 
-## ✨ Why LarpManager?
+## Why LarpManager?
 
 Windows' built-in Task Manager works, but it hasn't evolved much in responsiveness or visual craft. **LarpManager** pairs a **native Rust Win32 telemetry engine** (`NtQuerySystemInformation`, `DXGI`, `PDH`) with a **Liquid Glass** interface featuring real-time optical glass controls, floating mini-monitors, and instant System Tray wake.
 
-### ⚡ Highlights
+### Highlights
 
 - **Single-Syscall Process Enumeration:** Uses `NtQuerySystemInformation` to snapshot all running processes in ~2 ms with minimal CPU overhead.
 - **Standalone Single-File `.exe`:** Ships as a single executable (`WebView2Loader.dll` is embedded and auto-loaded at startup — zero extra DLLs required).
@@ -44,7 +44,7 @@ Windows' built-in Task Manager works, but it hasn't evolved much in responsivene
 
 ---
 
-## 📸 Preview
+## Preview
 
 <div align="center">
   <img src="docs/preview-processes.png" alt="LarpManager Processes & Floating CPU Widget" width="880" />
@@ -58,7 +58,7 @@ Windows' built-in Task Manager works, but it hasn't evolved much in responsivene
 
 ---
 
-## 📦 Installation
+## Installation
 
 1. Go to the [**Latest Release**](https://github.com/y4eq/LarpManager/releases/latest).
 2. Download **`LarpManager.exe`**.
@@ -68,7 +68,7 @@ Windows' built-in Task Manager works, but it hasn't evolved much in responsivene
 
 ---
 
-## 🛠️ Build from Source
+## Build from Source
 
 ```powershell
 git clone https://github.com/y4eq/LarpManager.git
@@ -81,7 +81,7 @@ The compiled standalone binary will be available at:
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 Contributions, issues, and feature requests are welcome!
 If you like **LarpManager**, consider giving the repository a **⭐ Star** to help others discover it.
